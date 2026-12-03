@@ -1,6 +1,6 @@
 services:
   db:
-    image: postgres:16-bookworm@sha256:d81f7b51697014367236d07ec58b54153fc28f828b72bf247fe5c7487520bcb0
+    image: postgres:19-bookworm@sha256:f8b826440669ad283328d2ac8326682539eddd91867904ad5abf4ec19269d241
     restart: unless-stopped
     environment:
       POSTGRES_DB: kira_rapi
